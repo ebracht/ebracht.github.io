@@ -1,3 +1,9 @@
+---
+layout: home 
+title: Liz Bracht
+permalink: /home/
+---
+
 
 <html lang="en">
 <head>
