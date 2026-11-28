@@ -1,7 +1,7 @@
 ---
-layout: home 
+layout: default 
 title: Liz Bracht
-permalink: /index/
+
 ---
 
 
