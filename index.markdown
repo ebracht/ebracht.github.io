@@ -37,7 +37,7 @@ title: Liz Bracht
           <!-- BIO -->
           <h2>Welcome to my website!</h2>
           <p>
-            I'm a developmental psychology researcher currently working in the [Cooperation Lab](https://www.bccooperationlab.com). 
+            I'm a developmental psychology researcher currently working in the <a href="/https://www.bccooperationlab.com/">Cooperation Lab</a>.
             I am interested in studying the development of theories of obligation and morality, 
             and how doing so can help better consider broader existential and philosophical questions.
           </p>
