@@ -31,7 +31,6 @@ title: Liz Bracht
         </div>
 
         <div class="main-text">
-          <h1>Liz Bracht</h1>
           <p class="title">Lab Coordinator · Boston College</p>
 
           <!-- BIO -->
