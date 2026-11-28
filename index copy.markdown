@@ -43,4 +43,20 @@ Click to learn more about [my interests](/about/), [my current research projects
 </div>      
 
 
-</div>
+cool if want buttons to pages 
+
+    <!-- ===================== NAV ===================== -->
+    <nav>
+      <div class="nav-inner">
+        <a href="index.html" class="nav-name">Liz Bracht</a>
+        <button class="nav-toggle" aria-label="Toggle menu" onclick="toggleNav()">
+          <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-links" id="nav-links">
+          <li><a href="/about/">About</a></li>
+          <li><a href="/research/">Research</a></li>
+          <li><a href="/files/BrachtCV_11.24.26.pdf">CV</a></li>
+        </ul>
+      </div>
+    </nav>
+
