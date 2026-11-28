@@ -31,7 +31,7 @@ title: Home
 <div style="max-width: 1200px; margin: 0 auto; text-align: left;" markdown="1">
 
 ## Welcome to my website!
-Click to learn more about [my interests](/about/), [my current research projects](/research/), and access my [CV](/files/BrachtCV_8.14.2026.pdf).
+Click to learn more about [my interests](/about/), [my current research projects](/research/), and access my [CV](/files/BrachtCV_11.24.26.pdf).
 
 <div style="width: 400px; height: 560px; overflow: hidden; position: relative;">
 

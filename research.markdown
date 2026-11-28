@@ -24,7 +24,7 @@ make the decisions they do.
 
 **************
 
-## Do costly signaling opportunities affect children’s third-party punishment?
+## Costly signaling opportunities do not affect children’s third-party punishment decisions
 
 Both adults and children engage in costly third-party punishment (TPP) of
 unequal resource distributions, highlighting a willingness to take a normative 

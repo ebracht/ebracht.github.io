@@ -27,9 +27,7 @@ title: Home
 
 #and then <div> after all text
 
----
-
-<!DOCTYPE html>
+---<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
@@ -42,53 +40,56 @@ title: Home
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🦕</text></svg>">
 </head>
 <body>
+  <div style="max-width: 1200px; margin: 0 auto; text-align: left;">
 
-  <!-- ===================== NAV ===================== -->
-  <nav>
-    <div class="nav-inner">
-      <a href="index.html" class="nav-name">Liz Bracht</a>
-      <button class="nav-toggle" aria-label="Toggle menu" onclick="toggleNav()">
-        <span></span><span></span><span></span>
-      </button>
-      <ul class="nav-links" id="nav-links">
-        <li><a href="about.html"</a></li> 
-        <li><a href="research.html">research</a></li>
-        <li><a href="CV.html">CV</a></li>
-      </ul>
-    </div>
-  </nav>
-
-  <!-- ===================== MAIN ===================== -->
-  <main>
-
-    <!-- HERO -->
-    <section class="hero">
-
-      <div class="hero-photo">
-      <img src="https://i.ibb.co/Zhdk7VM/liznow.jpg" 
-       onmouseout="this.src='https://i.ibb.co/Zhdk7VM/liznow.jpg'" 
-       onmouseover="this.src='https://i.ibb.co/WvLJW3gc/IMG-4996-2.jpg'" 
-       alt="liz picture" 
-       style="object-fit: cover; width: auto; height: auto;"/>
+    <!-- ===================== NAV ===================== -->
+    <nav>
+      <div class="nav-inner">
+        <a href="index.html" class="nav-name">Liz Bracht</a>
+        <button class="nav-toggle" aria-label="Toggle menu" onclick="toggleNav()">
+          <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-links" id="nav-links">
+          <li><a href="/about/">About</a></li>
+          <li><a href="/research/">Research</a></li>
+          <li><a href="/files/BrachtCV_11.24.26.pdf">CV</a></li>
+        </ul>
       </div>
+    </nav>
 
-      <div class="hero-text">
-        <h1>Liz Bracht</h1>
-        <p class="title">Lab Coordinator · Boston College</p>
+    <!-- ===================== MAIN ===================== -->
+    <main>
+      <!-- main -->
+      <section class="main">
+        <div class="liz-photo">
+          <img src="https://i.ibb.co/Zhdk7VM/liznow.jpg"
+               onmouseout="this.src='https://i.ibb.co/Zhdk7VM/liznow.jpg'"
+               onmouseover="this.src='https://i.ibb.co/WvLJW3gc/IMG-4996-2.jpg'"
+               alt="Liz Bracht"
+               style="object-fit: cover; width: auto; height: auto;" />
+        </div>
 
-        <!-- BIO: -->
-        <p>
-          I'm a developmental psychology researcher currently working in the [Cooperation Lab](https://www.bccooperationlab.com).
-          I eventually hope to study the development of theories of obligation and morality, 
-          and how doing so can help better consider broader existential and philosophical questions.
-        </p>
+        <div class="main-text">
+          <h1>Liz Bracht</h1>
+          <p class="title">Lab Coordinator · Boston College</p>
 
-  </main>
+          <!-- BIO -->
+          <h2>Welcome to my website!</h2>
+          <p>
+            I'm a developmental psychology researcher currently working in the 
+            <a href="https://www.bccooperationlab.com" target="_blank" rel="noopener">Cooperation Lab</a>.
+            I eventually hope to study the development of theories of obligation and morality, 
+            and how doing so can help better consider broader existential and philosophical questions.
+          </p>
+          <p>
+            Click to learn more about <a href="/about/">my interests</a>, 
+            <a href="/research/">my current research projects</a>, and access my 
+            <a href="/files/BrachtCV_11.24.26.pdf">CV</a>.
+          </p>
+        </div>
+      </section>
+    </main>
 
-  <footer>
-    <p>Liz Bracht · <a href="mailto:brachte@bc.ed">brachte@bc.edu</a></p>
-  </footer>
-
-  <script src="script.js"></script>
+  </div>
 </body>
 </html>
