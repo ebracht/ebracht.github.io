@@ -1,7 +1,7 @@
 ---
 layout: home 
 title: Liz Bracht
-permalink: /home/
+permalink: /index/
 ---
 
 
