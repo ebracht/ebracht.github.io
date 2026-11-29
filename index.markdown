@@ -34,7 +34,7 @@ title: Liz Bracht
           <p class="title">Lab Coordinator · Boston College</p>
           <!-- BIO -->
           <p>
-            I'm a developmental psychology researcher currently working in the [Cooperation Lab](https://www.bccooperationlab.com/).
+            I'm a developmental psychology researcher currently working in the <a href="https://www.bccooperationlab.com/">Cooperation Lab</a>.
             I am interested in studying the development of theories of obligation, prospection, and morality, 
             and how doing so can help us better consider broader existential questions.
           </p>
@@ -44,7 +44,7 @@ title: Liz Bracht
             <a href="/files/BrachtCV_11.24.26.pdf">CV</a>.
           </p>
           <p>
-          **Contact Me: [brachte@bc.edu](mailto:brachte@bc.edu)**
+          <a href="mailto:someone@example.com">Email Me</a>
         </div>
       </section>
     </main>
