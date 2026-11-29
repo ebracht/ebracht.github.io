@@ -9,19 +9,15 @@ permalink: /about/
 
 <div align="left" style="max-width: 1200px; margin: 0 auto; text-align: left;" markdown="1">
 
-Hi, I'm Liz! I currently work as the lab coordinator for the [Cooperation Lab](https://www.bccooperationlab.com) at Boston College, where I work with Dr. Katie McAuliffe.
-
-I am interested in the development of existential cognition and how it affects morality and social identity. I am also interested in how children learn, develop, and reason about understandings of related concepts including love, death, technology, and politics.
-
-Outside of research, I enjoy reading, working out, attempting to learn new crafts, and appreciating art in its many forms!
+I quite enjoy reading, though I will either finish a book in one sitting or over the course of several long months. 
+Post-college, I have developed a love for weight-lifting. I frequently attempt new hobbies, most often craft-related, and I hope to soon learn to crochet.
+I consider myself an avid walker. I can be found listening to music more often than not. I play sudoku daily.
 
 **************
 
-Currently reading: *Autumn*, Karl Ove Knausgård
+Currently reading: *Priestdaddy*, Patricia Lockwood 
 
-Last book I loved: *Beautyland*, Marie-Helene Bertino
-
-**Contact Me: [brachte@bc.edu](mailto:brachte@bc.edu)**
+Last book I loved: *The Safekeep*, Yael van der Wouden
 
 </div>
 

@@ -32,19 +32,19 @@ title: Liz Bracht
 
         <div class="main-text">
           <p class="title">Lab Coordinator · Boston College</p>
-
           <!-- BIO -->
-          <h2>Welcome to my website!</h2>
           <p>
-            I'm a developmental psychology researcher currently working in the <a href="/https://www.bccooperationlab.com/">Cooperation Lab</a>.
-            I am interested in studying the development of theories of obligation and morality, 
-            and how doing so can help better consider broader existential and philosophical questions.
+            I'm a developmental psychology researcher currently working in the [Cooperation Lab](https://www.bccooperationlab.com/).
+            I am interested in studying the development of theories of obligation, prospection, and morality, 
+            and how doing so can help us better consider broader existential questions.
           </p>
           <p>
             Click to learn more about <a href="/about/">my interests</a>, 
             <a href="/research/">my current research projects</a>, and access my 
             <a href="/files/BrachtCV_11.24.26.pdf">CV</a>.
           </p>
+          <p>
+          **Contact Me: [brachte@bc.edu](mailto:brachte@bc.edu)**
         </div>
       </section>
     </main>

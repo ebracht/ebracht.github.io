@@ -24,7 +24,7 @@ make the decisions they do.
 
 **************
 
-## Costly signaling opportunities do not affect children’s third-party punishment decisions
+## Costly signaling opportunities do not affect children’s third-party punishment decisions.
 
 Both adults and children engage in costly third-party punishment (TPP) of
 unequal resource distributions, highlighting a willingness to take a normative 
@@ -40,7 +40,7 @@ pro-social behavior, as a stronger signal when it’s available.
 
 **************
 
-## A cognitive load manipulation for children
+## The development of cognitive load manipulation for children
 
 Cognitive load manipulations are useful tools for differentiating the cognitive 
 processes that are more effortful from those that are more automatic. This 
