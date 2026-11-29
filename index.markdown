@@ -39,16 +39,10 @@ title: Liz Bracht
             and how doing so can help us better consider broader existential questions.
           </p>
           <p>
-            Click to learn more about <a href="/about/">my interests</a>, 
-            <a href="/research/">my current research projects</a>, and access my 
+            Click to learn more about <a href="/research/">my current research projects</a>, 
+            <a href="/about/">my non-research interests</a>,
+            and access my 
             <a href="/files/BrachtCV_11.24.26.pdf">CV</a>.
           </p>
           <p>
           <a href="mailto:someone@example.com">Email Me</a>
-        </div>
-      </section>
-    </main>
-
-  </div>
-</body>
-</html>

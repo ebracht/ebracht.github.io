@@ -20,6 +20,3 @@ Currently reading: *Priestdaddy*, Patricia Lockwood
 Last book I loved: *The Safekeep*, Yael van der Wouden
 
 </div>
-
-
-
